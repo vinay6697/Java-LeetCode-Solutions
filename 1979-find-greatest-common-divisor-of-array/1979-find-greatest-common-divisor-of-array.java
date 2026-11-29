@@ -10,10 +10,11 @@ class Solution {
                 small=nums[i];
         }
         int gcd=1;
-        for(int i=1;i<=large;i++)
-        {
-            if(small%i==0 && large%i==0)
-                gcd=i;
+
+       for(int i = small; i >= 1; i--) {
+            if(small % i == 0 && large % i == 0) {
+                return i;
+            }
         }
         return gcd;
     }
