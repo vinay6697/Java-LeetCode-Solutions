@@ -1,25 +1,25 @@
 class Solution {
-    public int majorityElement(int[] nums) {
-        int value = nums.length / 2;
+    // public int majorityElement1(int[] nums) {
+    //     int value = nums.length / 2;
 
-		HashMap<Integer, Integer> hm = new HashMap<>();
-		for (int i = 0; i < nums.length; i++) {
-			hm.put(nums[i], hm.getOrDefault(nums[i], 0) + 1);
-		}
+	// 	HashMap<Integer, Integer> hm = new HashMap<>();
+	// 	for (int i = 0; i < nums.length; i++) {
+	// 		hm.put(nums[i], hm.getOrDefault(nums[i], 0) + 1);
+	// 	}
 		
-		Set<Integer> keys=hm.keySet();
+	// 	Set<Integer> keys=hm.keySet();
 		
-		for(int i:keys)
-		{
-			if(hm.get(i)>value)
-				return i;
-		}
+	// 	for(int i:keys)
+	// 	{
+	// 		if(hm.get(i)>value)
+	// 			return i;
+	// 	}
 
-		return -1;
+	// 	return -1;
            
-    }
+    // }
 
-    public int majorityElement1(int[] nums) {
+    public int majorityElement(int[] nums) {
         int count=0;
         int ele=0;
 
