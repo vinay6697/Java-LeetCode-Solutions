@@ -15,7 +15,7 @@ class Solution {
         }
         return image;
     }
-    public int[][] flipAndInvertImage1(int[][] image) {
+    public int[][] flipAndInvertImage12(int[][] image) {
 
         for(int i=0;i<image.length;i++)
         {
